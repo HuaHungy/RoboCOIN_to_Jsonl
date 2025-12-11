@@ -1,0 +1,3 @@
+{"eef_acc_mag_index": 0, "eef_acc_mag": "constant"}
+{"eef_acc_mag_index": 1, "eef_acc_mag": "accelerating"}
+{"eef_acc_mag_index": 2, "eef_acc_mag": "decelerating"}
